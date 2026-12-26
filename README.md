@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hi, I'm Kumeshen 👋
 
-<!--
-**KumeshenBuildsWebsites/KumeshenBuildsWebsites** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Elevation Group**, based in Durban, South Africa.
 
-Here are some ideas to get you started:
+I build clean, mobile-friendly websites and web apps for small businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently working on
+- **Elevation Search** - a search web app built with HTML, CSS & JavaScript
+- Client websites for local businesses
+
+### 🌱 Currently learning
+- CSS design and responsive layouts
+- JavaScript
+- Capacitor, to turn web apps into Android apps
+
+### 💻 Skills
+HTML • CSS • JavaScript • GitHub • Cloudflare Workers
+
+### 🚀 Recent work
+- **ANTZ** - clothing website
+- **TalentFix** - indoor/outdoor maintenance website
+- **Bricyn Braai** - biltong & braai website
+- **Elevation Search** - search web app
+
+### 💬 Ask me about
+Building a website for your business, landing pages, and WhatsApp order buttons.
+
+### 📫 How to reach me
+Through Elevation Group on my website linked in my profile.
