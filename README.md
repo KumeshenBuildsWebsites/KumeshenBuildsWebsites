@@ -2,11 +2,11 @@
 
 Founder of **Elevation Group**, based in Durban, South Africa.
 
-I build clean, mobile-friendly websites and web apps for small businesses.
+I build clean, mobile-friendly websites and web apps for businesses.
 
 ### 🔭 Currently working on
 - **Elevation Search** - a search web app built with HTML, CSS & JavaScript
-- Client websites for local businesses
+- Client websites for businesses
 
 ### 🌱 Currently learning
 - CSS design and responsive layouts
@@ -14,7 +14,7 @@ I build clean, mobile-friendly websites and web apps for small businesses.
 - Capacitor, to turn web apps into Android apps
 
 ### 💻 Skills
-HTML • CSS • JavaScript • GitHub • Cloudflare Workers
+HTML • CSS • JavaScript • GitHub • Cloudflare Workers • Google Search
 
 ### 🚀 Recent work
 - **KumeshenBuildsWebsites** - Building Websites For Established Businesses Worldwide💻⚙️🔐
