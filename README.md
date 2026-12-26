@@ -17,8 +17,9 @@ I build clean, mobile-friendly websites and web apps for small businesses.
 HTML • CSS • JavaScript • GitHub • Cloudflare Workers
 
 ### 🚀 Recent work
+- **KumeshenBuildsWebsites** - Building Websites For Established Businesses Worldwide💻⚙️🔐
 - **ANTZ** - clothing website
-- **TalentFix** - indoor/outdoor maintenance website
+- **TalentZuluFixIt** - indoor/outdoor maintenance website
 - **Bricyn Braai** - biltong & braai website
 - **Elevation Search** - search web app
 
