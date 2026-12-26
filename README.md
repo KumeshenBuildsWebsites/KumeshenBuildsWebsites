@@ -27,5 +27,5 @@ HTML • CSS • JavaScript • GitHub • Cloudflare Workers
 Building a website for your business, landing pages, and WhatsApp order buttons.
 
 ### 📫 How to reach me
-Through my Website: https://kumeshenbuildswebsites.github.io/KumeshenBuildsWebsites/
+Through my Website linked in my profile.
 Through Elevation Group on my website linked in my profile.
